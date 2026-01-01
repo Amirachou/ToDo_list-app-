@@ -1,0 +1,908 @@
+Using pre-set license
+Built from '2022.2/staging' branch; Version is '2022.2.5f1 (551d45108343) revision 5578053'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Core' Language: 'fr' Physical Memory: 16088 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Unity 2022.2.5f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/Users/Choua/Downloads/2D-TowerDefense-master/2D-TowerDefense-master
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+51202
+Successfully changed project path to: C:/Users/Choua/Downloads/2D-TowerDefense-master/2D-TowerDefense-master
+C:/Users/Choua/Downloads/2D-TowerDefense-master/2D-TowerDefense-master
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [24048] Host "[IP] 192.168.100.119 [Port] 0 [Flags] 2 [Guid] 2527988777 [EditorId] 2527988777 [Version] 1048832 [Id] WindowsEditor(7,amira) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [24048] Host "[IP] 192.168.100.119 [Port] 0 [Flags] 2 [Guid] 2527988777 [EditorId] 2527988777 [Version] 1048832 [Id] WindowsEditor(7,amira) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+Refreshing native plugins compatible for Editor in 40.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.2.5f1 (551d45108343)
+[Subsystems] Discovering subsystems at path C:/Unity 2022.2.5f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Choua/Downloads/2D-TowerDefense-master/2D-TowerDefense-master/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a2)
+    Vendor:   NVIDIA
+    VRAM:     3964 MB
+    Driver:   32.0.15.7680
+Initialize mono
+Mono path[0] = 'C:/Unity 2022.2.5f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Unity 2022.2.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Unity 2022.2.5f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56688
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Unity 2022.2.5f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Unity 2022.2.5f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.024834 seconds.
+- Loaded All Assemblies, in  1.028 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.896 seconds
+Domain Reload Profiling:
+	ReloadAssembly (650ms)
+		BeginReloadAssembly (216ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (2ms)
+		LoadAllAssembliesAndSetupDomain (0ms)
+			LoadAssemblies (207ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (360ms)
+				TypeCache.Initialize (358ms)
+					TypeCache.ScanAssembly (344ms)
+				ResolveRequiredComponents (1ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (646ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (159ms)
+				SetLoadedEditorAssemblies (7ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (3ms)
+				ProcessInitializeOnLoadAttributes (388ms)
+				ProcessInitializeOnLoadMethodAttributes (89ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  2.728 seconds
+Refreshing native plugins compatible for Editor in 36.96 ms, found 2 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.460 seconds
+Domain Reload Profiling:
+	ReloadAssembly (720ms)
+		BeginReloadAssembly (429ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (19ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (57ms)
+		LoadAllAssembliesAndSetupDomain (1981ms)
+			LoadAssemblies (1191ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (999ms)
+				TypeCache.Initialize (534ms)
+					TypeCache.ScanAssembly (530ms)
+				ResolveRequiredComponents (19ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (1147ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (51ms)
+				SetLoadedEditorAssemblies (8ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (141ms)
+				ProcessInitializeOnLoadAttributes (590ms)
+				ProcessInitializeOnLoadMethodAttributes (334ms)
+				AfterProcessingInitializeOnLoad (22ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (19ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.16 seconds
+Refreshing native plugins compatible for Editor in 57.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2441 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 64 unused Assets / (84.5 KB). Loaded Objects now: 2881.
+Memory consumption went from 389.5 MB to 389.4 MB.
+Total: 22.272100 ms (FindLiveObjects: 0.830100 ms CreateObjectMapping: 0.721500 ms MarkObjects: 20.422100 ms  DeleteObjects: 0.292600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  3.249 seconds
+Refreshing native plugins compatible for Editor in 41.99 ms, found 2 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  4.250 seconds
+Domain Reload Profiling:
+	ReloadAssembly (705ms)
+		BeginReloadAssembly (505ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (48ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (68ms)
+		LoadAllAssembliesAndSetupDomain (2518ms)
+			LoadAssemblies (1252ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1272ms)
+				TypeCache.Initialize (591ms)
+					TypeCache.ScanAssembly (579ms)
+				ResolveRequiredComponents (3ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (2031ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (53ms)
+				SetLoadedEditorAssemblies (8ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (160ms)
+				ProcessInitializeOnLoadAttributes (1034ms)
+				ProcessInitializeOnLoadMethodAttributes (678ms)
+				AfterProcessingInitializeOnLoad (96ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 82.09 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2436 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 55 unused Assets / (58.8 KB). Loaded Objects now: 2884.
+Memory consumption went from 388.8 MB to 388.7 MB.
+Total: 13.944600 ms (FindLiveObjects: 0.423500 ms CreateObjectMapping: 0.220900 ms MarkObjects: 13.163400 ms  DeleteObjects: 0.134600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  8.843 seconds
+Refreshing native plugins compatible for Editor in 329.51 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[ScriptCompilation] NOT recompiling all scripts because this is an import worker process. Reason to compile was: Define symbols changed
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 31.274 seconds
+Domain Reload Profiling:
+	ReloadAssembly (2106ms)
+		BeginReloadAssembly (1545ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (26ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (210ms)
+		LoadAllAssembliesAndSetupDomain (6702ms)
+			LoadAssemblies (3007ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (4700ms)
+				TypeCache.Initialize (3146ms)
+					TypeCache.ScanAssembly (3129ms)
+				ResolveRequiredComponents (24ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (2023ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (82ms)
+				SetLoadedEditorAssemblies (15ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (331ms)
+				ProcessInitializeOnLoadAttributes (1202ms)
+				ProcessInitializeOnLoadMethodAttributes (358ms)
+				AfterProcessingInitializeOnLoad (34ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 66.71 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4301 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 103 unused Assets / (4.0 MB). Loaded Objects now: 4714.
+Memory consumption went from 0.65 GB to 0.64 GB.
+Total: 18.665100 ms (FindLiveObjects: 0.781500 ms CreateObjectMapping: 0.618600 ms MarkObjects: 14.841200 ms  DeleteObjects: 2.420700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  4.056 seconds
+Refreshing native plugins compatible for Editor in 83.92 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[ScriptCompilation] NOT recompiling all scripts because this is an import worker process. Reason to compile was: Define symbols changed
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  4.029 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1005ms)
+		BeginReloadAssembly (694ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (21ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (115ms)
+		LoadAllAssembliesAndSetupDomain (3005ms)
+			LoadAssemblies (1590ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1784ms)
+				TypeCache.Initialize (963ms)
+					TypeCache.ScanAssembly (948ms)
+				ResolveRequiredComponents (22ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (1784ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (60ms)
+				SetLoadedEditorAssemblies (13ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (251ms)
+				ProcessInitializeOnLoadAttributes (1053ms)
+				ProcessInitializeOnLoadMethodAttributes (367ms)
+				AfterProcessingInitializeOnLoad (40ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 71.46 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4301 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 103 unused Assets / (4.0 MB). Loaded Objects now: 4717.
+Memory consumption went from 0.65 GB to 0.64 GB.
+Total: 19.703900 ms (FindLiveObjects: 0.886700 ms CreateObjectMapping: 0.758600 ms MarkObjects: 14.221200 ms  DeleteObjects: 3.834100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  2.967 seconds
+Refreshing native plugins compatible for Editor in 46.05 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 26.228 seconds
+Domain Reload Profiling:
+	ReloadAssembly (571ms)
+		BeginReloadAssembly (313ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (11ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (84ms)
+		LoadAllAssembliesAndSetupDomain (2385ms)
+			LoadAssemblies (837ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1672ms)
+				TypeCache.Initialize (778ms)
+					TypeCache.ScanAssembly (770ms)
+				ResolveRequiredComponents (10ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (21864ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (30ms)
+				SetLoadedEditorAssemblies (5ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (200ms)
+				ProcessInitializeOnLoadAttributes (20870ms)
+				ProcessInitializeOnLoadMethodAttributes (732ms)
+				AfterProcessingInitializeOnLoad (27ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (13ms)
+Shader 'TextMeshPro/Distance Field SSD': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Refreshing native plugins compatible for Editor in 68.02 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4584 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 135 unused Assets / (5.1 MB). Loaded Objects now: 4986.
+Memory consumption went from 0.69 GB to 0.68 GB.
+Total: 17.805600 ms (FindLiveObjects: 0.813100 ms CreateObjectMapping: 0.315100 ms MarkObjects: 14.078700 ms  DeleteObjects: 2.592200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 33.29 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.1 MB). Loaded Objects now: 4986.
+Memory consumption went from 90.4 MB to 85.3 MB.
+Total: 22.117700 ms (FindLiveObjects: 0.498200 ms CreateObjectMapping: 0.429000 ms MarkObjects: 15.410500 ms  DeleteObjects: 5.776800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:QuantumUnityDBUtilitiesAssetGuidOverrideDependency: 6a0b3ffc4864bc680727a99e8c3a6ee1 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  3.526 seconds
+Refreshing native plugins compatible for Editor in 47.95 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  4.665 seconds
+Domain Reload Profiling:
+	ReloadAssembly (427ms)
+		BeginReloadAssembly (199ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (12ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (63ms)
+		LoadAllAssembliesAndSetupDomain (3075ms)
+			LoadAssemblies (1274ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1824ms)
+				TypeCache.Initialize (1080ms)
+					TypeCache.ScanAssembly (1058ms)
+				ResolveRequiredComponents (25ms)
+		FinalizeReload (0ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (0ms)
+			SetupLoadedEditorAssemblies (3251ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (66ms)
+				SetLoadedEditorAssemblies (15ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (702ms)
+				ProcessInitializeOnLoadAttributes (1940ms)
+				ProcessInitializeOnLoadMethodAttributes (449ms)
+				AfterProcessingInitializeOnLoad (79ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (273ms)
+Refreshing native plugins compatible for Editor in 61.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4584 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 135 unused Assets / (5.1 MB). Loaded Objects now: 4989.
+Memory consumption went from 0.69 GB to 0.68 GB.
+Total: 27.364600 ms (FindLiveObjects: 1.497500 ms CreateObjectMapping: 1.318200 ms MarkObjects: 21.222600 ms  DeleteObjects: 3.320900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:QuantumUnityDBUtilitiesAssetGuidOverrideDependency: 6a0b3ffc4864bc680727a99e8c3a6ee1 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 39882.674749 seconds.
+  path: Assets/QuantumUser/View/Generated
+  artifactKey: Guid(2fd00c0da0ec5504c98e8301f9cab874) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/View/Generated using Guid(2fd00c0da0ec5504c98e8301f9cab874) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8178abb35729e8ea9d5b81c4afd79d11') in 0.004101 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.033908 seconds.
+  path: Assets/QuantumUser/View/Generated/Quantum.Unity.asmref
+  artifactKey: Guid(516801e45c53a1149a9afc2d3b91cbb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/View/Generated/Quantum.Unity.asmref using Guid(516801e45c53a1149a9afc2d3b91cbb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '938e6198225a60282089f1132ff8fff1') in 0.000797 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.682658 seconds.
+  path: Assets/QuantumUser/Editor/Quantum.Unity.Editor.asmref
+  artifactKey: Guid(b534ddb2adb1da64c833ea1b1a640d55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Editor/Quantum.Unity.Editor.asmref using Guid(b534ddb2adb1da64c833ea1b1a640d55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd3d7650db0b66594bed0cf4ecaeef99') in 0.000826 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000833 seconds.
+  path: Assets/QuantumUser/Editor/QuantumDotnetProjectSettings.asset
+  artifactKey: Guid(16fa3236020d2c34f992a9ac5f9f739b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Editor/QuantumDotnetProjectSettings.asset using Guid(16fa3236020d2c34f992a9ac5f9f739b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '134039584397e45f3a287a31f93d5b86') in 0.019155 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/QuantumUser/Editor/QuantumGameGizmosSettings.asset
+  artifactKey: Guid(73d026398ca87fe46a6d85477863b02e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Editor/QuantumGameGizmosSettings.asset using Guid(73d026398ca87fe46a6d85477863b02e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d8b65d9dcae79742822888aba6990e0') in 0.005990 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 1.918586 seconds.
+  path: Assets/QuantumUser/Resources/BulletBazooka.prefab
+  artifactKey: Guid(47afb220e7818974c8051907a0da22da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/BulletBazooka.prefab using Guid(47afb220e7818974c8051907a0da22da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cbfc36a084072154aa0d4c4f10713ab4') in 0.294326 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 28
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/QuantumUser/Resources/QuantumMap_mesh.asset
+  artifactKey: Guid(ce716aa5627631f4db1207fbc00c1ab4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/QuantumMap_mesh.asset using Guid(ce716aa5627631f4db1207fbc00c1ab4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7c2a5f06534795d935cb1c3db8589f9') in 0.004476 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/QuantumUser/Resources/SkillInventoryData.asset
+  artifactKey: Guid(61166401586cd764682e5a431136bd8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/SkillInventoryData.asset using Guid(61166401586cd764682e5a431136bd8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '30be29b5df9464467f515c9ea69b23e7') in 0.004082 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/QuantumUser/Resources/WeaponDataBazooka.asset
+  artifactKey: Guid(739bab9d065832443861617404477491) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/WeaponDataBazooka.asset using Guid(739bab9d065832443861617404477491) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa3a50329123b6457e2726b1484e9341') in 0.018812 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 39
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/QuantumUser/Resources/PhotonServerSettings.asset
+  artifactKey: Guid(2a4802f3cc3800b4cad88fa50aa14062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/PhotonServerSettings.asset using Guid(2a4802f3cc3800b4cad88fa50aa14062) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77d3ccb8ef216f0ed24cc3305084907f') in 0.005211 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/QuantumUser/Resources/CharacterController2DConfig.asset
+  artifactKey: Guid(1df7e1493134ee943b79256b4052f8a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/CharacterController2DConfig.asset using Guid(1df7e1493134ee943b79256b4052f8a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '70513d4e187c4b4c1e5b2cbbb45ee61f') in 0.006502 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000147 seconds.
+  path: Assets/QuantumUser/Resources/QuantumDefaultConfigs.asset
+  artifactKey: Guid(be840ebf79033de4bb5d3dcb7bdb85e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/QuantumDefaultConfigs.asset using Guid(be840ebf79033de4bb5d3dcb7bdb85e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '345f7b9979507c1e293db55bcd73b040') in 0.018475 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/QuantumUser/Resources/SpawnPoint.prefab
+  artifactKey: Guid(4099aaf54cf72bd42868aec40b1955b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/SpawnPoint.prefab using Guid(4099aaf54cf72bd42868aec40b1955b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '22f96499c314c08c6dc68351718feebe') in 0.011245 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/QuantumUser/Resources/ElectrifySkillEntityPrototype.qprototype
+  artifactKey: Guid(9a2aae5c53f60a441a65d185284de291) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/ElectrifySkillEntityPrototype.qprototype using Guid(9a2aae5c53f60a441a65d185284de291) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '298796d20fd1074a7be50d8f41016f7c') in 0.053264 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000517 seconds.
+  path: Assets/QuantumUser/Resources/BulletMachineGun.prefab
+  artifactKey: Guid(ec5ed722a0d07c34da47ec09d860f1c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/BulletMachineGun.prefab using Guid(ec5ed722a0d07c34da47ec09d860f1c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '99dc499b0a26fea3e1129130f01f764b') in 0.062548 seconds 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000788 seconds.
+  path: Assets/QuantumUser/Resources/Character_Boy_Variant.prefab
+  artifactKey: Guid(f75c549de95fa3f4b88ab283b5aa5def) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/Character_Boy_Variant.prefab using Guid(f75c549de95fa3f4b88ab283b5aa5def) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7b8b1c87879bc38442dc829ac665075') in 1.737626 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1163
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/QuantumUser/Simulation/Bullet.qtn
+  artifactKey: Guid(8573c860d07dd3b488c1e9f5ae59557b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Simulation/Bullet.qtn using Guid(8573c860d07dd3b488c1e9f5ae59557b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2a31f6a02ed8e358d5af1870a7f1bc0a') in 0.014353 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/QuantumUser/Simulation/CharacterEvents.qtn
+  artifactKey: Guid(f8e795d2ba4f06d4bb63e81acf1cf79d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Simulation/CharacterEvents.qtn using Guid(f8e795d2ba4f06d4bb63e81acf1cf79d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74c43066f12f231d7589ded72b012b77') in 0.006065 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/QuantumUser/Simulation/Quantum.Simulation.asmref
+  artifactKey: Guid(5d49ae7b721e3d34f869bd3ae9855296) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Simulation/Quantum.Simulation.asmref using Guid(5d49ae7b721e3d34f869bd3ae9855296) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b467d867812d109a38bbb31b83f35ab3') in 0.004480 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/QuantumUser/Simulation/CharacterSignals.qtn
+  artifactKey: Guid(1d7bc9a47c694a73bae869740866ad13) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Simulation/CharacterSignals.qtn using Guid(1d7bc9a47c694a73bae869740866ad13) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39cc47f91df18cbb1da0035c2d7af6d1') in 0.007264 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/QuantumUser/Resources/ElectrifySkillPhysicsMaterial.asset
+  artifactKey: Guid(4c8bee6defb876c40b782aa67dafb6e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/ElectrifySkillPhysicsMaterial.asset using Guid(4c8bee6defb876c40b782aa67dafb6e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b1001936837334c9fec4b065d3833f88') in 0.003844 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000299 seconds.
+  path: Assets/QuantumUser/Resources/WeaponDataMachineGun.asset
+  artifactKey: Guid(5670ea22b401d32488450db7f9d125cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/WeaponDataMachineGun.asset using Guid(5670ea22b401d32488450db7f9d125cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd581ef57cb26b0a06e1da84b77f20e6d') in 0.034381 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time since last request: 0.000897 seconds.
+  path: Assets/QuantumUser/Resources/CharacterBase.prefab
+  artifactKey: Guid(cd72000d8bb2a774aa5c788f2f96a2da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/QuantumUser/Resources/CharacterBase.prefab using Guid(cd72000d8bb2a774aa5c788f2f96a2da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2546b54ac2beed0f7c2ee59b7e6b7239') in 0.467282 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 798
+========================================================================
+Received Import Request.
+  Time since last request: 1.939259 seconds.
+  path: Assets/Prefabs/Towers/CastleTower.prefab
+  artifactKey: Guid(09ee080a2e8fa9543b97d9f55bd0085b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Towers/CastleTower.prefab using Guid(09ee080a2e8fa9543b97d9f55bd0085b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef6042d9c3cc5c93f9bd071fecab8e8b') in 0.034805 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000289 seconds.
+  path: Assets/Prefabs/Towers/RockTower.prefab
+  artifactKey: Guid(2da76efc8df02a54e8ed798caee181bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Towers/RockTower.prefab using Guid(2da76efc8df02a54e8ed798caee181bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '65e14098af0e1f9c08858a2dbb2d13fc') in 0.037544 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 14.980368 seconds.
+  path: Assets/Standard Assets/Effects
+  artifactKey: Guid(128c007209371284d901763e4c7bb4aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Standard Assets/Effects using Guid(128c007209371284d901763e4c7bb4aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '67ddaa6853c0d6987c94d83036c7cb1c') in 0.162402 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 29.106326 seconds.
+  path: Assets/TextMesh Pro/Sprites
+  artifactKey: Guid(d0603b6d5186471b96c778c3949c7ce2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Sprites using Guid(d0603b6d5186471b96c778c3949c7ce2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5db1268436f4babbaeeb621e7f0ff8c') in 0.001127 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.266998 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.png
+  artifactKey: Guid(dffef66376be4fa480fb02b19edbe903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.png using Guid(dffef66376be4fa480fb02b19edbe903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5ee8d2b98657b654b480ed6d4b376fdb') in 0.033220 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 8.701906 seconds.
+  path: Assets/Prefabs/Checkpoints.prefab
+  artifactKey: Guid(7c2de2e0f03a9bf43a079e76dbd55e4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Checkpoints.prefab using Guid(7c2de2e0f03a9bf43a079e76dbd55e4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd13305592600496f2789985d4235eff4') in 0.004440 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 25
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Prefabs/Spawn.prefab
+  artifactKey: Guid(19425cfc21593b64aa8a4a642b213702) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Spawn.prefab using Guid(19425cfc21593b64aa8a4a642b213702) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a313132781b4d1d1ccd68d241f046fd') in 0.004120 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/TowerManager.prefab
+  artifactKey: Guid(8621fb6e8804d2e4682b73a28d35a678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TowerManager.prefab using Guid(8621fb6e8804d2e4682b73a28d35a678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '413fbb607e2a2b1c9a115e5780e64bcb') in 0.004945 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 4.654203 seconds.
+  path: Assets/Prefabs/Enemies
+  artifactKey: Guid(d667f9d49fea532408eb765336c30596) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Enemies using Guid(d667f9d49fea532408eb765336c30596) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '23c620f0152043825ca1b90b4fbe0f72') in 0.001379 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.043886 seconds.
+  path: Assets/Prefabs/Enemies/Enemy1.prefab
+  artifactKey: Guid(697f8da902db5bf4981bcd80f57cf657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Enemies/Enemy1.prefab using Guid(697f8da902db5bf4981bcd80f57cf657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74e0a502979e1c6d127c53d9bd396d36') in 0.290986 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 139
+========================================================================
+Received Import Request.
+  Time since last request: 2.790831 seconds.
+  path: Assets/Prefabs/Buttons/CastleTowerButton.prefab
+  artifactKey: Guid(99e1cfb3cb2049b4a9302062d715254e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Buttons/CastleTowerButton.prefab using Guid(99e1cfb3cb2049b4a9302062d715254e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fdad71f541a9feeb3b095f9d57024693') in 0.020636 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 35
+========================================================================
+Received Import Request.
+  Time since last request: 32.038496 seconds.
+  path: Assets/TextMesh Pro/Fonts/Bangers-Regular.ttf
+  artifactKey: Guid(2d0348554cbbd3b4a871eb6d507e6907) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Fonts/Bangers-Regular.ttf using Guid(2d0348554cbbd3b4a871eb6d507e6907) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5923cf9eac94f94c6bee182d614dbd7d') in 0.102120 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 7.292126 seconds.
+  path: Assets/Photon/PhotonLibs
+  artifactKey: Guid(73743e1f94df5bc408492d14319b7555) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon/PhotonLibs using Guid(73743e1f94df5bc408492d14319b7555) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94d5680ee1bc66b2d53100f817da1463') in 0.000897 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.500521 seconds.
+  path: Assets/Photon/PhotonLibs/netstandard2.0
+  artifactKey: Guid(638ab8d2c713dc84c8bcaa09002224e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon/PhotonLibs/netstandard2.0 using Guid(638ab8d2c713dc84c8bcaa09002224e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aad839b945884541663dc4d0942516ea') in 0.000781 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.119966 seconds.
+  path: Assets/Photon/PhotonRealtime
+  artifactKey: Guid(a621ca35afa930c44bfd52aea4e66f10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon/PhotonRealtime using Guid(a621ca35afa930c44bfd52aea4e66f10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94a3823b388c74a3b7d10b1ab82c877c') in 0.001108 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.920234 seconds.
+  path: Assets/Photon/Quantum
+  artifactKey: Guid(0cbe1bdf6fa1c2e4bb4059d12b4ff671) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon/Quantum using Guid(0cbe1bdf6fa1c2e4bb4059d12b4ff671) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be68e370bd9ee250f513bb0a81a9fa4c') in 0.004004 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.253938 seconds.
+  path: Assets/Photon/QuantumDemoInput
+  artifactKey: Guid(10e7c75fc6659a044a8c907917471af8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon/QuantumDemoInput using Guid(10e7c75fc6659a044a8c907917471af8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f254048930db6db3bb4dfc6031b8301') in 0.001991 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 11.632971 seconds.
+  path: Assets/Photon
+  artifactKey: Guid(616cfdeb79a265f479098b880a7c73d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon using Guid(616cfdeb79a265f479098b880a7c73d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4a329e8728092a974e7c3a10d7efc332') in 0.001461 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.736126 seconds.
+  path: Assets/Photon/Plugins
+  artifactKey: Guid(b6f23e94a27c88f4dbd473d2058a8f6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Photon/Plugins using Guid(b6f23e94a27c88f4dbd473d2058a8f6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f0a88c65fe6fda5daaddbdd678c2bbbe') in 0.000757 seconds 
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 42.96 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 63 unused Assets / (5.1 MB). Loaded Objects now: 5043.
+Memory consumption went from 99.6 MB to 94.5 MB.
+Total: 21.112900 ms (FindLiveObjects: 0.702400 ms CreateObjectMapping: 0.429400 ms MarkObjects: 16.291500 ms  DeleteObjects: 3.687100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:QuantumUnityDBUtilitiesAssetGuidOverrideDependency: 6a0b3ffc4864bc680727a99e8c3a6ee1 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:QuantumUnityDBImporterAssetObjectsDependency: 8cc05c2273e06e808e466218dbf56ddb -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+TcpMessagingSession - receive error
+AssetImportWorkerClient::OnTransportError - code=10054 error=Une connexion existante a dû être fermée par l’hôte distant.
